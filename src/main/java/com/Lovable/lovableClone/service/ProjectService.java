@@ -1,0 +1,20 @@
+package com.Lovable.lovableClone.service;
+
+import com.Lovable.lovableClone.dto.project.ProjectRequest;
+import com.Lovable.lovableClone.dto.project.ProjectResponse;
+import com.Lovable.lovableClone.dto.project.ProjectSummaryResponse;
+
+import java.util.List;
+
+public interface ProjectService {
+
+    List<ProjectSummaryResponse> getUserProjects();
+
+    ProjectResponse getUserProjectById(Long id);
+
+    ProjectResponse createProject(ProjectRequest request);
+
+    ProjectResponse updateProject(Long id, ProjectRequest request);
+
+    void softDelete(Long id);
+}

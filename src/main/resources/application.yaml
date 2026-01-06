@@ -18,3 +18,11 @@ spring:
         format_sql: true
 jwt:
   secret-key: as9b7aodlbjfkluosfd789ujeklfnlsduf90b8ha908w74tuqijvlckajdl
+
+stripe:
+  api:
+    secret: sk_test_51SkNwPK3E68aBzkOdnFSdElbG5Vn4E8pTfR1OrlGLYDdpQL347AcZi7oOlCDsYVQsqU0Kl0HGu8l2LG50vMZ1yWJ00w1IlRwME
+  webhook:
+    secret: whsec_1f2beb298b67fc1da93c54082fce1b10a7ecd7f2e09674f3b7e14f646393f1bc
+
+client.url: http://localhost:8080
